@@ -1,0 +1,12 @@
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\bin\Release\net8.0-windows\win-x64\WinAutoClicker.exe
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\bin\Release\net8.0-windows\win-x64\WinAutoClicker.deps.json
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\bin\Release\net8.0-windows\win-x64\WinAutoClicker.runtimeconfig.json
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\bin\Release\net8.0-windows\win-x64\WinAutoClicker.dll
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\obj\Release\net8.0-windows\win-x64\WinAutoClicker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\obj\Release\net8.0-windows\win-x64\WinAutoClicker.AssemblyInfoInputs.cache
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\obj\Release\net8.0-windows\win-x64\WinAutoClicker.AssemblyInfo.cs
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\obj\Release\net8.0-windows\win-x64\WinAutoClicker.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\obj\Release\net8.0-windows\win-x64\WinAutoClicker.dll
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\obj\Release\net8.0-windows\win-x64\refint\WinAutoClicker.dll
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\obj\Release\net8.0-windows\win-x64\WinAutoClicker.genruntimeconfig.cache
+C:\Users\Administrator\Downloads\WinAutoClicker_Multilingual_V1.4_Fix11_SmallEXE\WinAutoClicker_Multilingual_V1.4\obj\Release\net8.0-windows\win-x64\ref\WinAutoClicker.dll
