@@ -1,4 +1,4 @@
-﻿# WinAutoClicker 多國語言版 V1.4
+﻿# WinAutoClicker--Windows滑鼠&鍵盤連點器 多國語言版 V1.4
 
 ## 新增：F6 定時循環執行
 - 每次循環時間：30 秒、1 分鐘、5 分鐘、10 分鐘、自訂秒數。
